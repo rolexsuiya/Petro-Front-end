@@ -1,0 +1,180 @@
+body {
+  margin: 0;
+  font-family:
+    'Poppins',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'Roboto',
+    'Oxygen',
+    'Ubuntu',
+    'Cantarell',
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* for Common scrollbar css */
+::-webkit-scrollbar {
+  width: 5px !important;
+  height: 5px !important;
+}
+
+/* this targets the default scrollbar (compulsory) */
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+/* Hide Number Input Roller */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #e2e8f0 !important;
+  border-radius: 24px;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(146, 151, 165, 1) !important;
+}
+
+/* this will style the thumb, ignoring the track */
+
+::-webkit-scrollbar-button {
+  background-color: transparent !important;
+}
+
+/* optionally, you can style the top and the bottom buttons (left and right for horizontal bars) */
+
+::-webkit-scrollbar-corner {
+  background-color: transparent !important;
+}
+
+input[type='date']::-webkit-calendar-picker-indicator {
+  margin-top: 6px;
+  margin: 0;
+  padding: 0px;
+  background: url(@assets/calender.svg) no-repeat;
+}
+
+input[type='time']::-webkit-calendar-picker-indicator {
+  background: none;
+}
+
+.slick-dots li {
+  list-style: none;
+  cursor: pointer;
+  display: inline-block;
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 10px !important;
+  height: 10px !important;
+}
+
+.slick-dots img {
+  border: 5px solid #fff;
+  display: block;
+  margin: auto;
+}
+
+.slick-dots li button:before {
+  font-family: 'slick';
+  font-size: 8px !important;
+  line-height: 20px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 25px !important;
+  height: 25px !important;
+  content: '•';
+  text-align: center;
+  opacity: 0.25;
+  color: #0e70eb !important;
+}
+
+.react-datepicker__header {
+  background-color: #0e70eb !important;
+  text-align: center !important;
+}
+
+.react-datepicker__current-month,
+.react-datepicker-time__header,
+.react-datepicker-year-header {
+  color: #fff !important;
+}
+
+.react-datepicker-popper[data-placement^='bottom']
+  .react-datepicker__triangle::before,
+.react-datepicker-popper[data-placement^='bottom']
+  .react-datepicker__triangle::after {
+  display: none !important;
+}
+
+.react-datepicker__day {
+  color: #0e70eb !important;
+}
+
+.react-datepicker__day--in-selecting-range:not(
+    .react-datepicker__day--in-range,
+    .react-datepicker__month-text--in-range,
+    .react-datepicker__quarter-text--in-range,
+    .react-datepicker__year-text--in-range
+  ) {
+  background-color: #0e70eb !important;
+  color: #fff !important;
+}
+
+.react-datepicker__day--in-range {
+  background-color: #0e70eb !important;
+  color: #fff !important;
+}
+
+.react-datepicker__day--keyboard-selected {
+  background-color: #0e70eb !important;
+  color: #fff !important;
+}
+
+.input:focus-visible {
+  border-color: #0e70eb !important;
+}
+
+.react-datepicker__time-container
+  .react-datepicker__time
+  .react-datepicker__time-box
+  ul.react-datepicker__time-list
+  li.react-datepicker__time-list-item--selected {
+  background-color: #0e70eb;
+  color: white;
+  font-weight: bold;
+}
+
+.react-datepicker__day-name {
+  color: #fff !important;
+}
+
+.react-datepicker__day--selected:hover,
+.react-datepicker__day--selected {
+  background-color: #0e70eb !important;
+  color: #fff !important;
+}
+
+.react-datepicker-wrapper {
+  width: 100%;
+}

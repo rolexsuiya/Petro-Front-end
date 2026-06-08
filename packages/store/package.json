@@ -1,0 +1,32 @@
+{
+  "name": "@petroleum/store",
+  "version": "0.0.0",
+  "description": "Global Stores",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "sideEffects": false,
+  "scripts": {
+    "lint": "eslint \"./**/*.js*\" --fix",
+    "clean": "rm -rf node_modules && rm -rf dist"
+  },
+  "devDependencies": {
+    "eslint-config-custom": "*"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hot-toast": "^2.4.0",
+    "react-router-dom": "^6.3.0",
+    "ahooks": "^3.7.0",
+    "react-icons": "^4.4.0",
+    "moment": "^2.29.4",
+    "date-fns": "^2.29.3",
+    "papaparse": "^5.3.2",
+    "xlsx": "^0.18.5",
+    "@petroleum/utils": "*",
+    "@petroleum/logger": "*",
+    "@petroleum/routes": "*",
+    "@petroleum/config": "*"
+  }
+}

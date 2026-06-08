@@ -1,0 +1,65 @@
+export const drawer_style = {
+  rootSx: {
+    '& .MuiDrawer-paperAnchorBottom': {
+      boxSizing: 'border-box',
+      maxWidth: {
+        sm: 428,
+      },
+      right: 1,
+      mx: {
+        sm: 'auto',
+      },
+      borderRadius: '24px 24px 0px 0px',
+    },
+  },
+  headerSx: { p: 2, color: 'common.white' },
+  childrenSx: { p: 2, pb: 3, overflow: 'overlay' },
+  footerSx: {
+    p: 3,
+    bgcolor: 'common.white',
+    borderTop: '1.3px dashed',
+    borderColor: 'border.main',
+    position: 'absolute',
+    inset: 'auto 0 0 0',
+  },
+  closesSx: {
+    width: '15px',
+    cursor: 'pointer',
+    height: '14px',
+    color: 'common.white',
+  },
+  closeSx: {
+    position: 'fixed',
+    top: '2%',
+    backgroundColor: 'common.white',
+    marginLeft: '-49px',
+    padding: '8px',
+    height: '36px',
+    borderRadius: '50%',
+    width: '36px',
+    cursor: 'pointer',
+  },
+  rightClose: {
+    padding: '12px',
+    borderRadius: '50%',
+    width: '40px',
+    cursor: 'pointer',
+    backgroundColor: 'error.lighter',
+    color: 'error.lightMain',
+    height: '40px',
+    margin: '10px 10px',
+  },
+  totalHeaderSx: {
+    display: 'flex',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    borderBottom: '1px solid',
+    borderColor: 'border.main',
+    backgroundColor: 'primary.main',
+  },
+  iconTextSx: {
+    transform: 'rotate(-45deg)',
+    mt: '-4px',
+    mr: '4px',
+  },
+};

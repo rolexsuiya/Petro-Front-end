@@ -1,0 +1,100 @@
+export const lightTheme = {
+  palette: {
+    common: {
+      black: '#000',
+      black50: '#3D3D3D',
+      black100: '#0F0B11',
+      black200: '#101010',
+      black300: '#0E1824',
+      black400: '#241F46',
+      white: '#fff',
+    },
+    primary: {
+      light: '#5D9DEF',
+      lighter: '#D6E8FF',
+      lightest: '#EBF6FF',
+      main: '#0E70EB',
+      // rgb(14 112 235)
+      // dark: '#2A68B6',
+      dark: '#2687FF',
+    },
+    secondary: {
+      main: '#F58634',
+      light: '#FFF6F0',
+    },
+    primaryTints: {
+      A100: '#0055BF',
+      A200: '#569FFA',
+    },
+    primaryGreyishTints: {
+      50: '#F8FAFA',
+    },
+    orangeTints: {
+      50: '#FFF3EB',
+      100: '#F69D5B',
+      600: '#EB6D13',
+      200: '#ff9900',
+    },
+    yellow: {
+      200: '#ffc817',
+      800: '#FACC15',
+    },
+    teal: {
+      50: '#E1FFF3',
+    },
+    error: {
+      lighter: '#ffe8e8',
+      light: '#FFE0E0',
+      main: '#F44F5A',
+      background: '#FFEAEC',
+      lightMain: '#ff4b4b',
+      200: '#f76d63',
+      300: '#FF5A65',
+    },
+    green: {
+      main: '#25C460',
+      200: '#74d63b',
+    },
+    grey: {
+      100: '#F7F7F7',
+      200: '#eeeeee',
+      400: '#E3E3E3',
+      500: '#9e9e9e',
+      600: '#757575',
+      700: '#616161',
+      A300: '#F5F5F5',
+      A500: '#C5C5C5',
+      A800: '#ACACAC',
+      A900: '#0F0B117A',
+      B100: '#848484',
+      B200: 'grey.B200',
+      B300: '#707070',
+      B400: '#747474',
+    },
+    text: {
+      primary: '#000',
+      secondary: '#5C6266',
+      disabled: '#B7B7B7',
+      label: '#262C33',
+      hint: '#888888',
+    },
+    background: {
+      paper: '#fff',
+      light: '#F1F5F9',
+      lighter: '#FDFFFF',
+      A100: '#F0F0F0',
+    },
+    border: {
+      main: '#D6E8FF',
+      hover: '#D6E8FF',
+      focus: '#0E70EB',
+    },
+    type: 'light',
+    contrastThreshold: 3,
+    tonalOffset: 0.2,
+    divider: '#DBDBDB',
+  },
+  shadows: {
+    md: '0px 0px 10px #00000029',
+  },
+};
